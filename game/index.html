@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall Wardens — turn-based tactics</title>
+<meta name="description" content="Lanternfall Wardens: a turn-based tactics game. Five sky-lantern keepers drive storm sprites off a drifting island across three missions.">
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: radial-gradient(120% 120% at 50% 0%, #2c2a52 0%, #141126 70%);
+    display: grid; place-items: center;
+  }
+  #game {
+    display: block; touch-action: none; cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lanternfall Wardens, a turn-based tactics game. Click a blue tile to move the active keeper, click a storm sprite to preview an attack, click again to strike. Keyboard: WASD or arrows plus Enter, Tab, Space to end turn, H for help."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

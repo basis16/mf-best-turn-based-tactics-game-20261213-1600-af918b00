@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-cover.png",
+    "query": "?scene=cover"
+  },
+  {
+    "name": "2-attack-preview.png",
+    "query": "?scene=preview"
+  },
+  {
+    "name": "3-cinder-flask.png",
+    "query": "?scene=ability"
+  },
+  {
+    "name": "4-sky-relit.png",
+    "query": "?scene=victory"
+  }
+]
